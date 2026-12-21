@@ -435,3 +435,63 @@
 @keyframes kx-detail-in{from{opacity:0;transform:translateY(-7px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:760px){.kx-service-accordion summary{grid-template-columns:25px 1fr 22px;gap:12px;padding:23px 0}.kx-service-expanded{padding:0 36px 24px}.kx-form-progress{flex-direction:column;gap:6px}.kx-case-secondary{margin:35px 0}}
 @media(prefers-reduced-motion:reduce){.kx-service-expanded{animation:none}}
+
+
+/* KWAMS refinement: deliberate, craft-led interaction */
+.kx-hero-art .kx-art-orbit,
+.kx-hero-art .kx-art-cross{animation:none!important}
+.kx-marquee-track{animation-duration:48s}
+.kx-art-sticker,.kx-art-type,.kx-art-cross{transition:transform .55s cubic-bezier(.2,.7,.2,1)}
+.kx-art-collage:hover .kx-art-sticker{transform:translate(-5px,-7px) rotate(-2deg)}
+.kx-art-collage:hover .kx-art-type{transform:translate(3px,4px)}
+.kx-reveal{opacity:0;transform:translateY(22px);transition:opacity .75s ease,transform .75s cubic-bezier(.2,.65,.25,1)}
+.kx-reveal.is-visible{opacity:1;transform:translateY(0)}
+.kx-portfolio-card.kx-reveal{transition-duration:.65s}
+.kx-portfolio-image{overflow:hidden}
+.kx-portfolio-image:before{content:"";position:absolute;inset:0;background:var(--kwams-orange,#ff5a1f);opacity:0;mix-blend-mode:multiply;transition:opacity .35s ease;pointer-events:none;z-index:1}
+.kx-portfolio-image:hover:before{opacity:.055}
+.kx-portfolio-image>*{transition:transform .55s cubic-bezier(.2,.65,.25,1)}
+.kx-portfolio-image:hover .kx-concept-wordmark,
+.kx-portfolio-image:hover .kx-poster-copy,
+.kx-portfolio-image:hover .kx-pack-box,
+.kx-portfolio-image:hover .kx-editorial-sheet,
+.kx-portfolio-image:hover .kx-browser,
+.kx-portfolio-image:hover .kx-social-stack,
+.kx-portfolio-image:hover .kx-mark-symbol{transform:translateY(-5px)}
+.kx-project-visual img{transition:transform .7s cubic-bezier(.2,.65,.25,1)}
+.kx-project:hover .kx-project-visual img{transform:scale(1.045)}
+.kx-service-list a{transition:padding-left .3s ease,background-color .3s ease}
+.kx-service-list a:hover{padding-left:14px;background:rgba(255,90,31,.045)}
+.kx-service-list a>b{opacity:.35;transition:opacity .25s}
+.kx-service-list a:hover>b{opacity:.8}
+.kx-button,.kx-text-link,.kx-filters button,.kx-circle-link{transition:color .25s ease,background-color .25s ease,border-color .25s ease,transform .3s ease}
+.kx-button:hover{transform:translateY(-2px)}
+.kx-text-link span,.kx-nav-arrow,.kx-card-arrow{display:none!important}
+.kx-hero-actions .kx-button span,.kx-contact-main .kx-circle-link{font-size:0}
+.kx-contact-main .kx-circle-link{width:auto;height:auto;min-height:54px;padding:0 22px;border-radius:0;font-size:10px;letter-spacing:.12em;font-weight:700;text-transform:uppercase}
+.kx-contact-main .kx-circle-link:after{content:"START A PROJECT";font-size:10px}
+.kx-contact-main .kx-circle-link:hover{transform:translateY(-2px);background:#ff5a1f;color:#fff}
+.kx-hero-actions .kx-button span{display:none}
+.kx-hero-actions .kx-button-orange:after{content:"VIEW SELECTED WORK"}
+.kx-hero-actions .kx-button-line:after{content:"TELL US ABOUT IT"}
+.kx-project-stamp{font-size:0}
+.kx-project-stamp:after{content:"INTERNAL / STUDIO STUDY";font-size:9px}
+.kx-project-number{font-size:0!important}
+.kx-project-number:after{content:"STUDIO PROJECT";font-size:8px}
+.kx-inner-hero .kx-inner-hero-foot a{font-size:0}
+.kx-inner-hero .kx-inner-hero-foot a:after{content:"BACK TO WORK";font-size:10px;letter-spacing:.12em}
+.kx-hero-hero-mark span{display:none}
+.kx-inner .nav a span,.kwams-home .nav a span{display:none}
+.kx-inner .nav a,.kwams-home .nav a{position:relative}
+.kx-inner .nav a:after,.kwams-home .nav a:after{content:"";position:absolute;left:0;right:100%;bottom:-7px;height:1px;background:#ff5a1f;transition:right .25s ease}
+.kx-inner .nav a:hover:after,.kwams-home .nav a:hover:after,.kx-inner .nav a[aria-current=page]:after{right:0}
+@media(prefers-reduced-motion:reduce){
+ .kx-reveal{opacity:1;transform:none;transition:none}
+ .kx-marquee-track{animation:none}
+ .kx-art-sticker,.kx-art-type,.kx-art-cross,.kx-portfolio-image>*{transition:none}
+}
+@media(max-width:700px){
+ .kx-hero-art .kx-art-orbit,.kx-hero-art .kx-art-cross{display:none}
+ .kx-reveal{transform:translateY(12px)}
+ .kx-contact-main .kx-circle-link{margin-top:25px}
+}
