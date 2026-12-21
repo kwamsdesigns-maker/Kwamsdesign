@@ -4,7 +4,7 @@ A responsive, multi-page creative studio website for KWAMS.
 
 ## Pages
 - `index.html` — homepage
-- `work.html` — creative disciplines and portfolio information
+- `work.html` — filterable portfolio gallery\n- `work.js` — portfolio category filtering\n- `project-kwams-identity.html` — KWAMS internal studio identity case study
 - `services.html` — services and indicative pricing
 - `about.html` — studio and founder
 - `contact.html` — project enquiry form that prepares a WhatsApp message
