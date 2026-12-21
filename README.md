@@ -6,7 +6,8 @@ Responsive multi-page static website for KWAMS.
 - `index.html` — studio homepage, selected work, services, approach and contact.
 - `about.html` — studio story, philosophy and founder.
 - `services.html` — service descriptions and indicative pricing.
-- `work.html` — filterable portfolio.
+- `work.html` — editorial, filterable portfolio with real studio work and labelled concept compositions.
+- `concept-studies.html` — detailed presentation of self-initiated experimental concepts.
 - `project-kwams-identity.html` — internal KWAMS identity case study.
 - `contact.html` — project enquiry form that prepares a WhatsApp message.
 - `privacy.html` and `terms.html` — website information.
@@ -15,7 +16,9 @@ Responsive multi-page static website for KWAMS.
 ## Brand
 - Slogan: **MOVING FORWARD REGARDLESS.**
 - Philosophy: **MINIMAL VISUALS. MEANINGFUL STORIES.**
-- Charcoal: `#2D2D2D`; black: `#000000`; white: `#FFFFFF`; neutral greys.
+- Charcoal: `#2D2D2D`; black: `#000000`; white: `#FFFFFF`; neutral grey: `#A6A6A6`.
+- Accent: electric orange `#FF5A1F`, used selectively for emphasis and interaction.
+- Typography: Manrope and DM Sans. The supplied Gilroy archive was not available in the working folder during this update, so no unverified font file is referenced.
 - Official logo assets are referenced from the approved KWAMS image URLs.
 
 ## Run locally
@@ -35,4 +38,4 @@ For automatic submissions, storage, email notifications or file uploads, connect
 6. Add shop, payments and digital downloads only after a real commerce and delivery integration is selected.
 
 ## Editing
-Page content is in individual HTML files. Shared styling is in `styles.css`; shared navigation and scroll reveals are in `script.js`; portfolio filtering is in `work.js`; the enquiry flow is in `contact.js`.
+Page content is in individual HTML files. Shared styling and concept-art compositions are in `styles.css`; shared navigation, scroll progress, pointer response and reveals are in `script.js`; portfolio filtering is in `work.js`; the enquiry flow is in `contact.js`.
