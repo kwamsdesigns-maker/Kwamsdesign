@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kwamsdesigns-maker.github.io/Kwamsdesign/sitemap.xml
