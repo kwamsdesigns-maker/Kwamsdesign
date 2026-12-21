@@ -414,3 +414,24 @@
 .kx-work-hero{min-height:55vh}
 }
 @media(prefers-reduced-motion:reduce){.kx-art-cross{animation:none}.kx-portfolio-image:after{display:none}}
+
+.kx-hero-new h1{font-size:clamp(78px,12.5vw,180px);line-height:.78;letter-spacing:-.105em}
+.kx-service-accordion{border-top:1px solid #c9c8c2}.kx-service-accordion details{border-bottom:1px solid #c9c8c2}
+.kx-service-accordion summary{list-style:none;display:grid;grid-template-columns:45px 1fr 35px;gap:20px;align-items:center;padding:28px 5px;cursor:pointer}
+.kx-service-accordion summary::-webkit-details-marker{display:none}.kx-service-accordion summary>span{font-size:10px;color:#888}
+.kx-service-accordion summary h2{font:700 clamp(25px,4vw,45px) Manrope,sans-serif;letter-spacing:-.06em;margin:0;transition:color .2s}
+.kx-service-accordion summary>b{font-size:23px;font-weight:400;transition:transform .3s,color .3s}
+.kx-service-accordion details[open] summary h2,.kx-service-accordion summary:hover h2{color:var(--kx-orange)}
+.kx-service-accordion details[open] summary>b{transform:rotate(45deg);color:var(--kx-orange)}
+.kx-service-expanded{padding:0 55px 28px;animation:kx-detail-in .3s ease}
+.kx-service-expanded p{max-width:600px;color:#666;font-size:13px;line-height:1.7}
+.kx-service-expanded small{display:block;color:#888;font-size:8px;letter-spacing:.13em;font-weight:700}
+.kx-service-expanded a{display:inline-block;margin-top:18px;color:#222;font-size:9px;letter-spacing:.12em;font-weight:700;border-bottom:1px solid var(--kx-orange);padding-bottom:7px}
+.kx-form-progress{display:flex;justify-content:space-between;gap:12px;padding:0 0 14px;border-bottom:1px solid #c4c3bc;margin-bottom:12px}
+.kx-form-progress span{font-size:8px;letter-spacing:.13em;color:#888;font-weight:700}.kx-form-progress b{font-size:9px;color:var(--kx-orange)}
+.kx-case-secondary{margin:55px 0;background:#2d2d2d}
+.kx-case-type{position:relative;z-index:1;color:#f4f3ef;font:800 clamp(35px,7vw,90px)/.83 Manrope;letter-spacing:-.09em}
+.kx-case-type em{font-style:normal;color:var(--kx-orange)}.kx-case-type span{color:var(--kx-orange);font-size:.4em}
+@keyframes kx-detail-in{from{opacity:0;transform:translateY(-7px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:760px){.kx-service-accordion summary{grid-template-columns:25px 1fr 22px;gap:12px;padding:23px 0}.kx-service-expanded{padding:0 36px 24px}.kx-form-progress{flex-direction:column;gap:6px}.kx-case-secondary{margin:35px 0}}
+@media(prefers-reduced-motion:reduce){.kx-service-expanded{animation:none}}
